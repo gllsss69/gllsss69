@@ -1,5 +1,5 @@
 {
- "key": "71a378e",
+ "key": "93c0260e",
  "stars": 9,
  "contributions": 224,
  "repos": 27,
@@ -146,21 +146,21 @@
    "topics": []
   },
   {
-   "name": "termlrc",
-   "url": "https://github.com/gllsss69/termlrc",
-   "text": "lyrics in terminal",
-   "fork": false,
-   "stars": 1,
-   "language": "C#",
-   "topics": []
-  },
-  {
    "name": "Nexo_save_bot",
    "url": "https://github.com/gllsss69/Nexo_save_bot",
    "text": "Telegram bot for downloading videos via a link",
    "fork": false,
    "stars": 3,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "termlrc",
+   "url": "https://github.com/gllsss69/termlrc",
+   "text": "lyrics in terminal",
+   "fork": false,
+   "stars": 1,
+   "language": "C#",
    "topics": []
   }
  ],
