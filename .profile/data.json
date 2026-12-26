@@ -1,5 +1,5 @@
 {
- "key": "fc206000",
+ "key": "f9567141",
  "stars": 9,
  "contributions": 225,
  "repos": 27,
@@ -130,9 +130,13 @@
    {
     "c": 1,
     "day": 25,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
